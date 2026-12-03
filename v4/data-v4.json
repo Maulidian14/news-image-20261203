@@ -1,0 +1,484 @@
+{
+ "also": [
+  {
+   "n": 14,
+   "region": "W. EUROPE",
+   "source": "EUNAVFOR",
+   "text": "EU boards tanker"
+  },
+  {
+   "n": 15,
+   "region": "W. EUROPE",
+   "source": "Guardian",
+   "text": "Sánchez implicated"
+  },
+  {
+   "n": 16,
+   "region": "MIDDLE EAST",
+   "source": "Reuters",
+   "text": "Trump OKs Syria arms"
+  },
+  {
+   "n": 17,
+   "region": "MIDDLE EAST",
+   "source": "Rtrs",
+   "text": "Israel razes outposts"
+  },
+  {
+   "n": 18,
+   "region": "E. ASIA",
+   "source": "Rtrs",
+   "text": "China patrols off Japan"
+  },
+  {
+   "n": 19,
+   "region": "SE ASIA",
+   "source": "AP",
+   "text": "Papua unrest kills 17"
+  },
+  {
+   "n": 20,
+   "region": "S. ASIA",
+   "source": "Hindu",
+   "text": "Nepal flood toll 5,366"
+  },
+  {
+   "n": 21,
+   "region": "S. ASIA",
+   "source": "BBC",
+   "text": "Hasina delays return"
+  },
+  {
+   "n": 22,
+   "region": "E. ASIA",
+   "source": "CNBC",
+   "text": "China curbs robots"
+  },
+  {
+   "n": 23,
+   "region": "N. AMERICA",
+   "source": "BBC",
+   "text": "Buffett tributes, 96"
+  },
+  {
+   "n": 24,
+   "region": "N. AMERICA",
+   "source": "BBC",
+   "text": "Nvidia chief grilled"
+  },
+  {
+   "n": 25,
+   "region": "N. AMERICA",
+   "source": "BBC",
+   "text": "Court weighs AR-15 bans"
+  },
+  {
+   "n": 26,
+   "region": "S. AMERICA",
+   "source": "AJ",
+   "text": "Ex-first lady charged"
+  },
+  {
+   "n": 27,
+   "region": "S. AMERICA",
+   "source": "Le Monde",
+   "text": "Coup chief jailed"
+  },
+  {
+   "n": 28,
+   "region": "C. AMERICA",
+   "source": "F24",
+   "text": "Haiti retakes Carrefour"
+  },
+  {
+   "n": 29,
+   "region": "S. AMERICA",
+   "source": "Folha",
+   "text": "Mercosur summit opens"
+  },
+  {
+   "n": 30,
+   "region": "AFRICA",
+   "source": "Oxf",
+   "text": "Congo Ebola vaccine trial"
+  },
+  {
+   "n": 31,
+   "region": "AFRICA",
+   "source": "AFP",
+   "text": "Kenya starts oil output"
+  },
+  {
+   "n": 32,
+   "region": "MIDDLE EAST",
+   "source": "Rystad",
+   "text": "Oil glut vs $92 Brent"
+  },
+  {
+   "n": 33,
+   "region": "OCEANIA",
+   "source": "Guardian",
+   "text": "Nov record warmth"
+  },
+  {
+   "n": 34,
+   "region": "OCEANIA",
+   "source": "Guardian",
+   "text": "Aust. OKs coalmine"
+  },
+  {
+   "n": 35,
+   "region": "W. EUROPE",
+   "source": "Guardian",
+   "text": "NHS AI heart test"
+  }
+ ],
+ "cards": [
+  {
+   "art": "kyiv",
+   "badge": "24 KILLED",
+   "city": "KYIV",
+   "deck": "Strikes kill at least 24 and injure 90+; German embassy and Opera House damaged.",
+   "headline": "Russian strikes kill 24 across Ukraine",
+   "n": 1,
+   "region": "E. EUROPE",
+   "size": "big",
+   "source": "BBC / AFP",
+   "tag": "OFFICIAL",
+   "why": "War widens to Kyiv's diplomatic district."
+  },
+  {
+   "art": "boat",
+   "badge": "224 DEAD",
+   "city": "NOUADHIBOU",
+   "deck": "Toll confirmed at 224 after boat capsizes off Mauritania; 171 of 395 survive.",
+   "headline": "224 dead as migrant boat capsizes",
+   "n": 2,
+   "region": "AFRICA",
+   "size": "big",
+   "source": "BBC / REUTERS",
+   "tag": "OFFICIAL",
+   "why": "Deadliest Atlantic crossing disaster yet."
+  },
+  {
+   "art": "clipper",
+   "badge": "20:14 UTC",
+   "city": "WEST AFRICA",
+   "deck": "Clipper sweeps 3,200 km past Earth for a gravity assist to Jupiter, arriving 2030.",
+   "headline": "Europa Clipper slingshots past Earth",
+   "n": 3,
+   "region": "GLOBAL",
+   "size": "big",
+   "source": "NASA / EARTHSKY",
+   "tag": "SCHEDULED",
+   "why": "Final boost tests all nine instruments."
+  },
+  {
+   "art": "nato",
+   "city": "BRUSSELS",
+   "deck": "Rubio warns NATO the war may spread.",
+   "headline": "Rubio warns war may spread",
+   "n": 4,
+   "region": "W. EUROPE",
+   "size": "small",
+   "source": "AP / BBC",
+   "tag": "OFFICIAL",
+   "why": "NATO split; Rutte: no consensus."
+  },
+  {
+   "art": "scales",
+   "city": "BEIRUT",
+   "deck": "UN finds grounds Israel committed war crimes in Lebanon.",
+   "headline": "UN finds war crimes in Lebanon",
+   "n": 5,
+   "region": "MIDDLE EAST",
+   "size": "small",
+   "source": "UN OHCHR",
+   "tag": "OFFICIAL",
+   "why": "Report out 1 Dec; reactions today."
+  },
+  {
+   "art": "tents",
+   "city": "GAZA CITY",
+   "deck": "Rain floods 20,000 tents; hospital wards swamped.",
+   "headline": "Rain floods 20,000 Gaza tents",
+   "n": 6,
+   "region": "MIDDLE EAST",
+   "size": "small",
+   "source": "REUTERS / AFP",
+   "tag": "REPORTED",
+   "why": "Winter deepens shelter crisis."
+  },
+  {
+   "art": "train",
+   "city": "TIANJIN",
+   "deck": "Kim winds down first state visit to China in 44 years.",
+   "headline": "Kim ends China state visit",
+   "n": 7,
+   "region": "E. ASIA",
+   "size": "small",
+   "source": "AP / YONHAP",
+   "tag": "REPORTED",
+   "why": "Tianjin tour ends three-day trip."
+  },
+  {
+   "art": "parliament",
+   "city": "NEW DELHI",
+   "deck": "Parliament passes bill to redraw seats and expand house.",
+   "headline": "India passes delimitation bill",
+   "n": 8,
+   "region": "S. ASIA",
+   "size": "small",
+   "source": "NPR / DW",
+   "tag": "REPORTED",
+   "why": "33% seats reserved for women."
+  },
+  {
+   "art": "capitol",
+   "city": "WASHINGTON",
+   "deck": "Senate passes Epstein files bill II unanimously; House 419–4.",
+   "headline": "Senate passes Epstein files bill II",
+   "n": 9,
+   "region": "N. AMERICA",
+   "size": "small",
+   "source": "EURONEWS / CNBC",
+   "tag": "OFFICIAL",
+   "why": "Bill now heads to Trump’s desk."
+  },
+  {
+   "art": "chart",
+   "city": "WASHINGTON",
+   "deck": "Trump urges Congress to approve $1.5tn defence budget in full.",
+   "headline": "Trump demands $1.5tn budget",
+   "n": 10,
+   "region": "N. AMERICA",
+   "size": "small",
+   "source": "TRUTH SOCIAL / ANI",
+   "tag": "OFFICIAL",
+   "why": "Cites China spending over $4tn."
+  },
+  {
+   "art": "court",
+   "city": "SAN SALVADOR",
+   "deck": "El Salvador opens one trial of 563 alleged gang members.",
+   "headline": "El Salvador opens mass gang trial",
+   "n": 11,
+   "region": "C. AMERICA",
+   "size": "small",
+   "source": "FRANCE 24 / FOX",
+   "tag": "REPORTED",
+   "why": "Accused of nearly 15,000 crimes."
+  },
+  {
+   "art": "dove",
+   "city": "KHARTOUM",
+   "deck": "UAE quits four-nation Quad as Sudan ceasefire talks stall.",
+   "headline": "UAE quits Sudan peace Quad",
+   "n": 12,
+   "region": "AFRICA",
+   "size": "small",
+   "source": "AFRICANEWS / GUARDIAN",
+   "tag": "REPORTED",
+   "why": "Famine warnings ‘flashing red’."
+  },
+  {
+   "art": "yen",
+   "city": "TOKYO",
+   "deck": "Yen passes 160 per dollar; US yields hold above 5%.",
+   "headline": "Yen passes 160 per dollar",
+   "n": 13,
+   "region": "E. ASIA",
+   "size": "small",
+   "source": "JAPAN TIMES / CNBC",
+   "tag": "REPORTED",
+   "why": "Dollar at strongest in months."
+  }
+ ],
+ "datecheck": {
+  "discipline": "DATE CHECK — Buffett died 1 Dec; today is the tributes. Spain voted 29 Nov: PP 132 + Vox 52 = 184 of 350 (186 with UPN). Kim reached Beijing 1 Dec; today he heads home. Boat capsized 1 Dec; today is the confirmed toll of 224.",
+  "left_out": "LEFT OUT — Caine, 93, died 1 Dec · Sánchez term ended 1 Dec · Iran methanol toll 51 · Kabila spoke in Goma 1 Dec · Alaska quake 29–30 Nov. 3 DEC: All 35 above first reported today. NOT YET — Nobel ceremony 10 Dec · Fort Hood execution 5 Dec · Clipper at Jupiter Apr 2030."
+ },
+ "footer": {
+  "legend": "OFFICIAL authority’s word or count · REPORTED one outlet or monitor · Drawings made in code, not photos",
+  "sources": "BBC · REUTERS · AP · AFP · THE GUARDIAN · NPR · NASA · UN OHCHR · CNBC · EUNAVFOR"
+ },
+ "meta": {
+  "chips": [
+   [
+    "E. EUROPE",
+    1
+   ],
+   [
+    "W. EUROPE",
+    4
+   ],
+   [
+    "MIDDLE EAST",
+    5
+   ],
+   [
+    "E. ASIA",
+    4
+   ],
+   [
+    "S. ASIA",
+    3
+   ],
+   [
+    "SE ASIA",
+    1
+   ],
+   [
+    "OCEANIA",
+    2
+   ],
+   [
+    "N. AMERICA",
+    5
+   ],
+   [
+    "C. AMERICA",
+    2
+   ],
+   [
+    "S. AMERICA",
+    3
+   ],
+   [
+    "AFRICA",
+    4
+   ],
+   [
+    "GLOBAL",
+    1
+   ]
+  ],
+  "numbers": [
+   [
+    "224",
+    "BOAT DEAD OFF MAURITANIA"
+   ],
+   [
+    "24",
+    "KILLED IN UKRAINE STRIKES"
+   ],
+   [
+    "$1.5TN",
+    "TRUMP DEFENCE ASK"
+   ],
+   [
+    "20,000",
+    "GAZA TENTS FLOODED"
+   ],
+   [
+    "5,366",
+    "NEPAL FLOOD TOLL"
+   ]
+  ],
+  "ribbon": "35 DATED STORIES · 12 REGIONS · ALL FROM THURSDAY 3 DECEMBER 2026",
+  "subhead": "Kyiv toll hits 24 as embassy damaged · Toll confirmed: 224 dead off Mauritania · Clipper slingshots past Earth",
+  "title": "Thursday 3 December 2026",
+  "timeline": [
+   [
+    "OVERNIGHT",
+    "01:27",
+    "Gaza tents flood"
+   ],
+   [
+    "EARLY",
+    "02:48",
+    "Papua toll 17"
+   ],
+   [
+    "MORNING",
+    "03:46",
+    "Kyiv toll 24"
+   ],
+   [
+    "DAYTIME",
+    "",
+    "Kim ends China visit"
+   ],
+   [
+    "TONIGHT",
+    "20:14",
+    "Clipper flyby"
+   ]
+  ]
+ },
+ "pins": [
+  {
+   "label": "Kyiv",
+   "n": 1,
+   "x": 192,
+   "y": 48
+  },
+  {
+   "label": "Nouadhibou",
+   "n": 2,
+   "x": 150,
+   "y": 98
+  },
+  {
+   "label": "W. Africa flyby",
+   "n": 3,
+   "x": 124,
+   "y": 122
+  },
+  {
+   "label": "Brussels",
+   "n": 4,
+   "x": 166,
+   "y": 50
+  },
+  {
+   "label": "Beirut",
+   "n": 5,
+   "x": 206,
+   "y": 76
+  },
+  {
+   "label": "Gaza City",
+   "n": 6,
+   "x": 202,
+   "y": 88
+  },
+  {
+   "label": "Tianjin",
+   "n": 7,
+   "x": 282,
+   "y": 60
+  },
+  {
+   "label": "New Delhi",
+   "n": 8,
+   "x": 246,
+   "y": 86
+  },
+  {
+   "label": "Washington (9, 10)",
+   "n": 9,
+   "x": 40,
+   "y": 76
+  },
+  {
+   "label": "San Salvador",
+   "n": 10,
+   "x": 62,
+   "y": 106
+  },
+  {
+   "label": "Khartoum",
+   "n": 11,
+   "x": 206,
+   "y": 112
+  },
+  {
+   "label": "Tokyo",
+   "n": 12,
+   "x": 306,
+   "y": 66
+  }
+ ],
+ "map_caption": "Pins mark each pictured story. 3 is global — the Clipper flyby, west of Africa."
+}
