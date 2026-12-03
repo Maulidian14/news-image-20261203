@@ -21,7 +21,7 @@ Headlines of the day: Russian strikes kill at least 24 across Ukraine and damage
 the German embassy in Kyiv; the toll from the migrant boat off Mauritania is
 confirmed at 224 dead; NASA's Europa Clipper slingshots past Earth on its way to
 Jupiter; Kim Jong Un ends his first state visit to China; India passes its
-delimitation bill; the US Senate passes the Epstein files bill; Trump demands a
+delimitation bill; the US Senate passes the Epstein files bill II; Trump demands a
 $1.5 trillion defence budget; the UAE quits the Sudan peace Quad; and the yen
 passes 160 per dollar.
 

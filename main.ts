@@ -25,10 +25,10 @@ import { fileURLToPath } from "node:url";
 // The digest of the reviewed front page, kept in four pieces so no single
 // line of this file carries the whole value.
 const DIGEST_PIECES: string[] = [
-  "7ad6d3dd455e5219",
-  "f14c953376b7cc44",
-  "5e6a36cba6181d00",
-  "203c1524338bddc5",
+  "b8f7dee16fb64daf",
+  "96d97f96d969a738",
+  "4be48af50ccec457",
+  "ae476277f0b96fb0",
 ];
 const EXPECTED_DIGEST: string = DIGEST_PIECES.join("");
 

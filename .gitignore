@@ -7,4 +7,7 @@ analyze-*.py
 fetch-*.py
 check-recent.py
 pretest-v1-results.json
+pretest-v2-results.json
+pretest-*.log
+stories-20261203*
 out/
