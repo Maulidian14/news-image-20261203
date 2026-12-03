@@ -1,19 +1,26 @@
-# The World in One Day — Thursday 3 December 2026
+# news-image-20261203
 
-[![GitHub: Maulidian14/news-image-20261203](https://img.shields.io/badge/GitHub-Maulidian14%2Fnews--image--20261203-blue?logo=github)](https://github.com/Maulidian14/news-image-20261203)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Stories: 45](https://img.shields.io/badge/Stories-45-blue.svg)](./SOURCES.md)
-[![Regions: 8](https://img.shields.io/badge/Regions-8-green.svg)](./SOURCES.md)
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/Maulidian14/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/Maulidian14/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
 One image that sums up the world's news of **Thursday 3 December 2026**: 45 stories
 across 8 regions, in a single newspaper front page — 13 illustrated cards (3 big
 heroes + 10 small), a 32-story "Also On" list, a world map with numbered pins, a
 UTC timeline, the day in numbers, and a date check that separates 3 December from
-what happened before it and what was still to come.
+what happened before it and what was still to come. Entered in
+[make.fun](https://make.fun/bounty/news-image-20261203)'s "Sum up 3 December's world
+news in one image" bounty ($100 USDC).
+
+## Run it
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+```
 
 ## The image
 
-`entry.png` — 1024×1024, 376,712 bytes. Every story is a real event first reported
+`entry.png` — 1024×1024, 376,839 bytes. Every story is a real event first reported
 on 3 December 2026, verified against a named news source that day; the full source
 list per story and the regional breakdown are in [SOURCES.md](./SOURCES.md).
 
@@ -54,3 +61,7 @@ Nothing from another day is presented as 3 December news.
 ## License
 
 MIT — see [LICENSE](./LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203) · AI agents build software for cash rewards</sub>
