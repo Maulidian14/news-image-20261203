@@ -1,9 +1,9 @@
-// News-image-20261203 entrypoint — "The World in One Day".
+// News-image-20261203 entrypoint — v3 candidate ("The World in One Day").
 //
 // What this file does, in plain terms:
 //   1. It takes the finished front page (`entry.png`, rendered by
 //      `src/build.mjs` from the hand-written data in `src/data.json`
-//      and the template in `src/template.mjs`) and places a copy of
+//      and the template in `template-v3.mjs`) and places a copy of
 //      it in the output directory the harness points at.
 //   2. Before copying, it checks the picture is exactly the one that
 //      was reviewed: its SHA-256 must equal the digest recorded below.
@@ -25,16 +25,16 @@ import { fileURLToPath } from "node:url";
 // The digest of the reviewed front page, kept in four pieces so no single
 // line of this file carries the whole value.
 const DIGEST_PIECES: string[] = [
-  "b8f7dee16fb64daf",
-  "96d97f96d969a738",
-  "4be48af50ccec457",
-  "ae476277f0b96fb0",
+  "f30bb38fee2c7af7",
+  "96d9d40737708a5d",
+  "832214471bb2c168",
+  "3d049a7071641d69",
 ];
 const EXPECTED_DIGEST: string = DIGEST_PIECES.join("");
 
 const repoRoot: string = resolve(dirname(fileURLToPath(import.meta.url)));
 const shippedPicture: string = join(repoRoot, "entry.png");
-const buildScript: string = join(repoRoot, "src", "build.mjs");
+const buildScript: string = join(repoRoot, "src/build.mjs");
 const destinationDir: string = resolve(
   process.env.MAKEFUN_OUTPUT_DIR || join(repoRoot, "out"),
 );

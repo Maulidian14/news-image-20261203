@@ -1,6 +1,6 @@
-// Build the 3 December 2026 front page: validate src/data.json, render
-// src/template.mjs into render.html, then screenshot it at exactly
-// 1024x1024 into entry.png (or the path given as the first argument).
+// Build the v3 front page (branch snapshot): validate data.json, render template.mjs
+// into ../render.html, then screenshot it at exactly 1024x1024 into
+// ../entry.png (or the path given as the first argument).
 // No network, no downloads: everything is local.
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
@@ -10,10 +10,9 @@ import { fileURLToPath } from "node:url";
 import { renderPage } from "./template.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
-const root = resolve(here, "..");
-const dataPath = join(root, "src", "data.json");
-const pagePath = join(root, "render.html");
-const outPath = resolve(process.argv[2] || join(root, "entry.png"));
+const dataPath = join(here, "data.json");
+const pagePath = join(here, "../render.html");
+const outPath = resolve(process.argv[2] || join(here, "../entry.png"));
 
 function fail(msg) {
   console.error("build: " + msg);
@@ -28,14 +27,23 @@ const small = cards.filter((c) => c.size === "small");
 if (cards.length !== 13) fail("expected 13 cards, got " + cards.length);
 if (big.length !== 3) fail("expected 3 big cards, got " + big.length);
 if (small.length !== 10) fail("expected 10 small cards, got " + small.length);
-if (also.length !== 32) fail("expected 32 also-on items, got " + also.length);
-if (cards.length + also.length !== 45) fail("expected 45 stories total");
+if (also.length !== 28) fail("expected 28 also-on items, got " + also.length);
+if (cards.length + also.length !== 41) fail("expected 41 stories total");
 if ((doc.pins || []).length !== 12) fail("expected 12 map pins");
-if ((doc.meta.utc || []).length !== 5) fail("expected 5 UTC stamps");
+if ((doc.meta.timeline || []).length !== 5) fail("expected 5 timeline segments");
 if ((doc.meta.numbers || []).length !== 5) fail("expected 5 day-in-numbers");
-if ((doc.meta.chips || []).length !== 8) fail("expected 8 region chips");
+if ((doc.meta.chips || []).length !== 12) fail("expected 12 region chips");
 const chipSum = doc.meta.chips.reduce((acc, pair) => acc + pair[1], 0);
-if (chipSum !== 45) fail("region chips sum to " + chipSum + ", not 45");
+if (chipSum !== 41) fail("region chips sum to " + chipSum + ", not 41");
+// Cross-check: no story that appears as a card or list item may appear in
+// the DATE CHECK left-out line (one status per event).
+const leftOut = (doc.datecheck.left_out || "").toLowerCase();
+if (leftOut.includes("mauritania") || leftOut.includes("lebanon")) {
+  fail("DATE CHECK left-out mentions a card story (Mauritania/Lebanon)");
+}
+if (!doc.datecheck.discipline.includes("184 of 350")) fail("DATE CHECK missing Spain seats");
+if (!doc.datecheck.discipline.includes("PP 132")) fail("DATE CHECK missing PP 132");
+if (cards[2].tag !== "SCHEDULED") fail("hero 3 Clipper must be SCHEDULED, not " + cards[2].tag);
 const seen = new Set();
 for (const c of cards) {
   if (seen.has(c.n)) fail("duplicate card number " + c.n);
@@ -100,4 +108,4 @@ if (png.length > 1024 * 1024) fail("output is over 1 MiB: " + png.length + " byt
 const sha = createHash("sha256").update(png).digest("hex");
 console.log("build: wrote " + outPath);
 console.log("build: 1024x1024, " + png.length + " bytes, sha256 " + sha);
-console.log("build: 45 stories, 13 cards (3 big + 10 small), 32 also-on, 12 pins — all checks passed");
+console.log("build: 41 stories, 13 cards (3 big + 10 small), 28 also-on, 12 pins, 12 regions — all checks passed");
