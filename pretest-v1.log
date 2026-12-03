@@ -1,0 +1,4 @@
+game 1 order 0 attempt 0: 151s elapsed
+game 1 order 0: no verdict, retrying once
+game 1 order 0 attempt 1: 55s elapsed
+game 1 order 0: verdict A margin 1 picked_ours=True score_ours=0.60

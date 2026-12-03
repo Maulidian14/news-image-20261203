@@ -1,0 +1,10 @@
+# Research + tooling files — NOT part of the entry snapshot.
+*.py
+live-20261203-1245.json
+lb-1129-final.json
+refs-*.webp
+analyze-*.py
+fetch-*.py
+check-recent.py
+pretest-v1-results.json
+out/
